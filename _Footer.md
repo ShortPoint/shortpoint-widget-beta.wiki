@@ -1,4 +1,4 @@
-**Useful Links**
+Useful Links:
 ---
 * [Official Website](http://www.shortpoint.com/)
 * [Support Portal](http://support.shortpoint.com/)
